@@ -1,7 +1,7 @@
 <h1 align="center">👋 Hi, I'm Abhijith P</h1>
 
 <p align="center">
-  💼 Flutter Developer at Tirtha Yatra 
+  💼 Software Engineer at Tirtha Yatra 
   <img src="https://github.com/user-attachments/assets/f674c5f3-3b0f-41d8-9841-7916bb706bd1" alt="logo" width="30" style="vertical-align: middle; margin-left: 6px;" />
 </p>
 
