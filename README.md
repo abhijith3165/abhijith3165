@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Abhijith P
+<h1 align="center">👋 Hi, I'm Abhijith P</h1>
 
 <p align="center">
   💼 Flutter Developer at Tirtha Yatra 
@@ -6,8 +6,7 @@
 </p>
 
 <p align="center">
-  👨‍💻 Flutter Developer • Mobile App Enthusiast • Problem Solver
-</p>
+Building Mobile Apps • Clean UI • Scalable Architecture</p>
 
 ## 🚀 About
 
