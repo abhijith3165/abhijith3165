@@ -1,31 +1,21 @@
 # 👋 Hi, I'm Abhijith
 
-Welcome to my GitHub profile!
+💼 Flutter Developer at Tirtha Yatra
 
-## 💼 About Me
+## 🚀 About
 
-* Software developer working on enterprise and organizational projects
-* Passionate about building scalable and maintainable systems
-* Experienced in collaborating across teams and contributing to shared codebases
+* Building mobile applications using Flutter
+* Working on organizational and production-level projects
+* Focused on clean UI and scalable architecture
 
-## 🔧 Tech Stack
+## 🛠️ Tech
 
-* Languages: JavaScript / TypeScript / Python (update as needed)
-* Frameworks: React / Node.js / (add yours)
-* Tools: Git, Docker, CI/CD pipelines
+* Flutter & Dart
+* REST APIs
+* Git & version control
 
-## 📂 Repositories
+## 🤝 Work
 
-This account contains:
+Contributing to projects under the Tirtha Yatra organization.
 
-* Internal and office-related projects
-* Proof-of-concept implementations
-* Contributions to team repositories
-
-## 🤝 Collaboration
-
-I actively contribute to organizational repositories and team-driven projects.
-
-## 📫 Contact
-
-For collaboration or queries, feel free to connect via official channels.
+---
