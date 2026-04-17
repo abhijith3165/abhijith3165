@@ -1,16 +1,31 @@
-## Hi there 👋
+# 👋 Hi, I'm Abhijith
 
-<!--
-**abhijith3165/abhijith3165** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile!
 
-Here are some ideas to get you started:
+## 💼 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Software developer working on enterprise and organizational projects
+* Passionate about building scalable and maintainable systems
+* Experienced in collaborating across teams and contributing to shared codebases
+
+## 🔧 Tech Stack
+
+* Languages: JavaScript / TypeScript / Python (update as needed)
+* Frameworks: React / Node.js / (add yours)
+* Tools: Git, Docker, CI/CD pipelines
+
+## 📂 Repositories
+
+This account contains:
+
+* Internal and office-related projects
+* Proof-of-concept implementations
+* Contributions to team repositories
+
+## 🤝 Collaboration
+
+I actively contribute to organizational repositories and team-driven projects.
+
+## 📫 Contact
+
+For collaboration or queries, feel free to connect via official channels.
